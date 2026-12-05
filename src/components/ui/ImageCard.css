@@ -1,0 +1,95 @@
+.image-card {
+  position: relative;
+  min-width: 0;
+}
+
+.image-card__inner {
+  display: flex;
+  height: 100%;
+  flex-direction: column;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  transition: border-color 180ms ease;
+}
+
+/* Invisible button laid over the whole card, so the title stays a real heading outside it. */
+.image-card__hit {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  width: 100%;
+  cursor: pointer;
+}
+
+.image-card__hit:hover + .image-card__inner,
+.image-card__hit:focus-visible + .image-card__inner {
+  border-color: var(--color-primary);
+}
+
+.image-card__hit:focus-visible + .image-card__inner {
+  outline: 2px solid var(--color-ring);
+  outline-offset: 3px;
+}
+
+.image-card__media {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  background: var(--color-white);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.image-card__media img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Contain: drawings and charts stay whole inside the frame. */
+.image-card--contain .image-card__media img {
+  padding: 1rem;
+  object-fit: contain;
+}
+
+.image-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.4rem 1.5rem 1.5rem;
+}
+
+.image-card__title {
+  margin: 0 0 0.6rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.image-card__text {
+  color: var(--color-muted-foreground);
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.image-card__hint {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.image-card__hint svg {
+  width: 0.95rem;
+  height: 0.95rem;
+}

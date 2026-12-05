@@ -1,0 +1,19 @@
+.news-grid-section {
+  background: var(--color-secondary);
+}
+
+.news-grid-section__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .news-grid-section__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .news-grid-section__intro {
+    margin-bottom: 2rem;
+  }
+}

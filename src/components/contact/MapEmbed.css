@@ -1,0 +1,6 @@
+.map-embed iframe {
+  display: block;
+  width: 100%;
+  height: clamp(22rem, 38vw, 30rem);
+  border: 0;
+}

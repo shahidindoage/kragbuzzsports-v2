@@ -1,0 +1,19 @@
+.video-library {
+  background: var(--color-white);
+}
+
+.video-library__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .video-library__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .video-library__intro {
+    margin-bottom: 2rem;
+  }
+}

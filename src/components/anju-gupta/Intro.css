@@ -1,0 +1,21 @@
+.anju-intro {
+  background: var(--color-background);
+}
+
+.anju-intro .section-title {
+  font-size: 4.2rem;
+}
+
+.anju-intro__text {
+  margin-top: 1.5rem;
+}
+
+.anju-intro__forms {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .anju-intro .section-title {
+    font-size: 3.3rem;
+  }
+}

@@ -1,0 +1,65 @@
+.modal {
+  width: min(100% - 2rem, 42rem);
+  margin: auto;
+  padding: 0;
+  border: 0;
+  background: var(--color-background);
+  color: var(--color-foreground);
+  animation: modal-in 220ms ease-out;
+}
+
+.modal::backdrop {
+  background: color-mix(in oklab, var(--color-carbon) 76%, transparent);
+  animation: modal-backdrop-in 220ms ease-out;
+}
+
+.modal__inner {
+  padding: 2.5rem;
+}
+
+.modal__close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  display: grid;
+  width: 2.5rem;
+  height: 2.5rem;
+  place-items: center;
+  border: 1px solid var(--color-border);
+  color: var(--color-carbon);
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.modal__close:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+.modal__close svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+@keyframes modal-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+
+@keyframes modal-backdrop-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .modal__inner {
+    padding: 1.5rem;
+  }
+}

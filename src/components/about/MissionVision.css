@@ -1,0 +1,108 @@
+.mission-vision {
+  background: var(--color-carbon);
+  color: var(--color-background);
+  border-top: 4px solid var(--color-primary);
+}
+
+.mission-vision .eyebrow {
+  color: var(--color-background);
+}
+
+.mission-vision .section-title {
+  color: var(--color-background);
+}
+
+.mission-vision__intro {
+  max-width: 760px;
+  margin-bottom: 3.3rem;
+}
+
+.mission-vision__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.mission-vision__column {
+  padding-right: 4rem;
+}
+
+.mission-vision__column + .mission-vision__column {
+  padding-right: 0;
+  padding-left: 4rem;
+  border-left: 1px solid color-mix(in oklab, var(--color-background) 18%, transparent);
+}
+
+.mission-vision__column h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 0 0 1.5rem;
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+/* Same short red rule as the eyebrows. */
+.mission-vision__column h3::before {
+  width: 2.25rem;
+  height: 2px;
+  flex: 0 0 auto;
+  background: var(--color-primary);
+  content: "";
+}
+
+.mission-vision__column .mission-vision__lead {
+  margin-bottom: 1.25rem;
+  color: var(--color-background);
+  font-size: 1.15rem;
+  line-height: 1.6;
+}
+
+.mission-vision__column p {
+  color: color-mix(in oklab, var(--color-background) 76%, transparent);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.mission-vision__column p + p {
+  margin-top: 0.9rem;
+}
+
+.mission-vision__column a {
+  color: var(--color-background);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.mission-vision__column a:hover {
+  color: var(--color-primary);
+}
+
+@media (max-width: 850px) {
+  .mission-vision__intro {
+    margin-bottom: 2.4rem;
+  }
+
+  .mission-vision__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-vision__column,
+  .mission-vision__column + .mission-vision__column {
+    padding: 0;
+    border-left: 0;
+  }
+
+  .mission-vision__column + .mission-vision__column {
+    margin-top: 2.5rem;
+    padding-top: 2.5rem;
+    border-top: 1px solid color-mix(in oklab, var(--color-background) 18%, transparent);
+  }
+
+  .mission-vision__column .mission-vision__lead {
+    font-size: 1.05rem;
+  }
+}

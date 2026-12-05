@@ -1,0 +1,75 @@
+.brand-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+}
+
+.brand-card__logo {
+  display: grid;
+  height: 12rem;
+  place-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Fixed square: percentage heights do not resolve reliably for images inside grid tiles. */
+.brand-card__logo img {
+  width: 9rem;
+  height: 9rem;
+  object-fit: contain;
+  /* Hides the light gray box baked into the logo files without shifting the logo colors. */
+  mix-blend-mode: darken;
+}
+
+.brand-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.5rem 1.5rem 1.35rem;
+}
+
+.brand-card__index {
+  margin-bottom: 0.6rem;
+  color: var(--color-primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.brand-card__title {
+  margin: 0 0 0.7rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 400;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+/* Only the first lines are shown; "Read more" opens the full text in a pop-up. */
+.brand-card__text {
+  display: -webkit-box;
+  margin-bottom: 1.5rem;
+  overflow: hidden;
+  color: var(--color-muted-foreground);
+  font-size: 0.88rem;
+  line-height: 1.7;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.brand-card__footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1rem;
+  margin-top: auto;
+}
+
+.brand-card .brand-card__more {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+}

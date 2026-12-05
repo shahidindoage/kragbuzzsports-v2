@@ -1,0 +1,19 @@
+.ar-strengths {
+  background: var(--color-secondary);
+}
+
+.ar-strengths__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .ar-strengths__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .ar-strengths__intro {
+    margin-bottom: 2rem;
+  }
+}

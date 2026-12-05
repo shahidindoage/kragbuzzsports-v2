@@ -1,0 +1,32 @@
+.article-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.article-grid__more {
+  min-width: 0;
+}
+
+@media (max-width: 1200px) {
+  .article-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* The tile would otherwise sit alone in a half-empty row. */
+  .article-grid--collapsed .article-grid__more {
+    grid-column: 1 / -1;
+  }
+
+  .article-grid--collapsed .more-tile {
+    min-height: 9rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .article-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

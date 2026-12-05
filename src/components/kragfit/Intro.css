@@ -1,0 +1,21 @@
+.kragfit-intro {
+  background: var(--color-background);
+}
+
+.kragfit-intro .section-title {
+  font-size: 4.2rem;
+}
+
+.kragfit-intro__text {
+  margin-top: 1.5rem;
+}
+
+.kragfit-intro__offers {
+  margin: 1.5rem 0;
+}
+
+@media (max-width: 600px) {
+  .kragfit-intro .section-title {
+    font-size: 3.3rem;
+  }
+}

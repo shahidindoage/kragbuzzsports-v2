@@ -1,0 +1,19 @@
+.tip-top-why {
+  background: var(--color-secondary);
+}
+
+.tip-top-why__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .tip-top-why__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .tip-top-why__intro {
+    margin-bottom: 2rem;
+  }
+}

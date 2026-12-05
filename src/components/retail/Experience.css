@@ -1,0 +1,31 @@
+.retail-experience {
+  background: var(--color-background);
+}
+
+.retail-experience .section-title {
+  font-size: 4.2rem;
+}
+
+.retail-experience__row + .retail-experience__row {
+  margin-top: 6rem;
+}
+
+.retail-experience__text {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 850px) {
+  .retail-experience__row + .retail-experience__row {
+    margin-top: 4.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .retail-experience .section-title {
+    font-size: 3.3rem;
+  }
+
+  .retail-experience__row + .retail-experience__row {
+    margin-top: 3.5rem;
+  }
+}

@@ -1,0 +1,52 @@
+.more-tile {
+  display: flex;
+  width: 100%;
+  min-height: 14rem;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-white);
+  color: var(--color-foreground);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  line-height: 1.4;
+  text-align: center;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    border-color 180ms ease,
+    color 180ms ease;
+}
+
+.more-tile svg {
+  width: 2rem;
+  height: 2rem;
+  color: var(--color-primary);
+  transition: color 180ms ease;
+}
+
+.more-tile:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+.more-tile:hover svg {
+  color: var(--color-primary-foreground);
+}
+
+/* Same shape as the photos around it. */
+.more-tile--photo {
+  min-height: 0;
+  aspect-ratio: 3 / 2;
+}
+
+/* Stretches to the height of the cards in its row. */
+.more-tile--fill {
+  height: 100%;
+}

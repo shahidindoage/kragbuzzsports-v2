@@ -1,0 +1,19 @@
+.coverage {
+  background: var(--color-secondary);
+}
+
+.coverage__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .coverage__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .coverage__intro {
+    margin-bottom: 2rem;
+  }
+}

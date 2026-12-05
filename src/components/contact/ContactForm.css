@@ -1,0 +1,163 @@
+.contact-form-section {
+  background: var(--color-secondary);
+}
+
+.contact-form-section__inner {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: 5rem;
+}
+
+.contact-form-section .section-title {
+  font-size: 4.2rem;
+}
+
+.contact-form-section__lead {
+  max-width: 440px;
+  margin-top: 1.4rem;
+  color: var(--color-muted-foreground);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+/* Form */
+
+.contact-form {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  padding: 2.5rem;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.contact-form__field {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.contact-form__field--full,
+.contact-form__note,
+.contact-form__submit {
+  grid-column: 1 / -1;
+}
+
+.contact-form label {
+  color: var(--color-foreground);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--color-border);
+  background: var(--color-background);
+  color: var(--color-foreground);
+  font-size: 0.95rem;
+  outline: 0;
+  transition: border-color 180ms ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: var(--color-carbon);
+}
+
+.contact-form textarea {
+  min-height: 9.5rem;
+  resize: vertical;
+}
+
+.contact-form__note {
+  color: var(--color-muted-foreground);
+  font-size: 0.8rem;
+  line-height: 1.6;
+}
+
+.contact-form__submit {
+  justify-self: start;
+}
+
+/* Confirmation after sending */
+
+.contact-form--sent {
+  align-items: start;
+  gap: 0.9rem;
+}
+
+.contact-form--sent > * {
+  grid-column: 1 / -1;
+}
+
+.contact-form__done {
+  display: grid;
+  width: 3.25rem;
+  height: 3.25rem;
+  place-items: center;
+  margin-bottom: 0.6rem;
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+.contact-form__done svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+.contact-form--sent h3 {
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.contact-form--sent p {
+  max-width: 460px;
+  color: var(--color-muted-foreground);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.contact-form--sent p a {
+  color: var(--color-foreground);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.contact-form--sent p a:hover {
+  color: var(--color-primary);
+}
+
+.contact-form--sent .button {
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 850px) {
+  .contact-form-section__inner {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .contact-form {
+    padding: 1.5rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .contact-form-section .section-title {
+    font-size: 3.3rem;
+  }
+
+  .contact-form {
+    grid-template-columns: 1fr;
+    padding: 1.25rem;
+  }
+}

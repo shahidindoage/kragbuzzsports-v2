@@ -1,0 +1,54 @@
+.brand-modal__header {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  /* Keeps long titles clear of the close button. */
+  padding-right: 3rem;
+}
+
+.brand-modal__logo {
+  width: 6rem;
+  height: 6rem;
+  flex: 0 0 auto;
+  object-fit: contain;
+  mix-blend-mode: darken;
+}
+
+.brand-modal__title {
+  margin: 0;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.08;
+  text-transform: uppercase;
+}
+
+.brand-modal__text {
+  margin: 1.5rem 0 0;
+  color: var(--color-muted-foreground);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.brand-modal__socials {
+  margin-top: 1.75rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 600px) {
+  .brand-modal__header {
+    gap: 1rem;
+    padding-right: 2.5rem;
+  }
+
+  .brand-modal__logo {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+
+  .brand-modal__title {
+    font-size: 1.5rem;
+  }
+}

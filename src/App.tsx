@@ -1,0 +1,48 @@
+import { Route, Routes } from "react-router-dom";
+import SiteLayout from "./components/layout/SiteLayout";
+import AnjuGuptaPage from "./pages/AnjuGuptaPage";
+import ArStampingsPage from "./pages/ArStampingsPage";
+import AboutPage from "./pages/AboutPage";
+import ContactPage from "./pages/ContactPage";
+import HomePage from "./pages/HomePage";
+import InfrastructurePage from "./pages/InfrastructurePage";
+import KbCommunicationsPage from "./pages/KbCommunicationsPage";
+import KragbuzzRetailPage from "./pages/KragbuzzRetailPage";
+import KragfitPage from "./pages/KragfitPage";
+import MediaPage from "./pages/MediaPage";
+import NewsEventsPage from "./pages/NewsEventsPage";
+import NotFoundPage from "./pages/NotFoundPage";
+import SportsManagementPage from "./pages/SportsManagementPage";
+import TeamPage from "./pages/TeamPage";
+import TipTopPage from "./pages/TipTopPage";
+import VideoPage from "./pages/VideoPage";
+import WhatWeDoPage from "./pages/WhatWeDoPage";
+
+export default function App() {
+  return (
+    <Routes>
+      <Route element={<SiteLayout />}>
+        <Route index element={<HomePage />} />
+        <Route
+          path="anju-guptas-art-and-craft-studio"
+          element={<AnjuGuptaPage />}
+        />
+        <Route path="a-r-stampings" element={<ArStampingsPage />} />
+        <Route path="about-kragbuzz" element={<AboutPage />} />
+        <Route path="contact-us" element={<ContactPage />} />
+        <Route path="infrastructure" element={<InfrastructurePage />} />
+        <Route path="kb-communications" element={<KbCommunicationsPage />} />
+        <Route path="kragbuzz-retail" element={<KragbuzzRetailPage />} />
+        <Route path="kragfit" element={<KragfitPage />} />
+        <Route path="media" element={<MediaPage />} />
+        <Route path="news-events" element={<NewsEventsPage />} />
+        <Route path="sports-management" element={<SportsManagementPage />} />
+        <Route path="team" element={<TeamPage />} />
+        <Route path="tip-top-paint-brushes" element={<TipTopPage />} />
+        <Route path="video" element={<VideoPage />} />
+        <Route path="what-we-do" element={<WhatWeDoPage />} />
+      </Route>
+      <Route path="*" element={<NotFoundPage />} />
+    </Routes>
+  );
+}

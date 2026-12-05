@@ -1,0 +1,98 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  white-space: nowrap;
+  border-radius: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  line-height: calc(1.25 / 0.875);
+  cursor: pointer;
+  transition:
+    background-color 180ms ease,
+    color 180ms ease,
+    border-color 180ms ease;
+}
+
+.button svg {
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.button:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 1px var(--color-ring);
+}
+
+.button:disabled {
+  pointer-events: none;
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Variants */
+
+.button--primary {
+  border: 1px solid var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+  font-weight: 700;
+}
+
+.button--primary:hover {
+  border-color: var(--color-signal);
+  background: var(--color-signal);
+}
+
+.button--ghost:hover {
+  background: color-mix(in oklab, currentcolor 12%, transparent);
+}
+
+.button--outline {
+  border: 1px solid currentcolor;
+  background: transparent;
+  color: inherit;
+}
+
+.button--outline:hover {
+  border-color: var(--color-primary);
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+/* Sizes */
+
+.button--sm {
+  height: 2rem;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.8rem;
+}
+
+.button--sm svg {
+  width: 0.875rem;
+  height: 0.875rem;
+}
+
+.button--md {
+  height: 2.25rem;
+  padding: 0.5rem 1rem;
+}
+
+.button--lg {
+  height: 2.5rem;
+  padding: 0.5rem 2rem;
+}
+
+.button--md svg,
+.button--lg svg,
+.button--icon svg {
+  width: 1rem;
+  height: 1rem;
+}
+
+.button--icon {
+  width: 2.25rem;
+  height: 2.25rem;
+}

@@ -1,0 +1,82 @@
+.who-we-are {
+  background: var(--color-secondary);
+}
+
+.who-we-are__intro {
+  margin-bottom: 3.3rem;
+}
+
+.who-we-are__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.who-we-are__point {
+  padding: 1.75rem 1.75rem 1.75rem 0;
+  border-right: 1px solid var(--color-border);
+}
+
+.who-we-are__point:nth-child(2n) {
+  padding-right: 0;
+  padding-left: 1.75rem;
+  border-right: 0;
+}
+
+.who-we-are__point:nth-child(n + 3) {
+  border-top: 1px solid var(--color-border);
+}
+
+.who-we-are__index {
+  display: block;
+  margin-bottom: 0.7rem;
+  color: var(--color-primary);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+.who-we-are__point p {
+  max-width: 560px;
+  color: var(--color-muted-foreground);
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.who-we-are__point p + p {
+  margin-top: 0.8rem;
+}
+
+@media (max-width: 850px) {
+  .who-we-are__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .who-we-are__intro {
+    margin-bottom: 2rem;
+  }
+
+  .who-we-are__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .who-we-are__point,
+  .who-we-are__point:nth-child(2n) {
+    padding: 1.2rem 0;
+    border-right: 0;
+  }
+
+  .who-we-are__point:nth-child(n + 3) {
+    border-top: 0;
+  }
+
+  .who-we-are__point:nth-child(n + 2) {
+    border-top: 1px solid var(--color-border);
+  }
+
+  .who-we-are__point p {
+    font-size: 0.91rem;
+  }
+}

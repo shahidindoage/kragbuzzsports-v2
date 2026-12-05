@@ -1,0 +1,23 @@
+.management-tourism {
+  background: var(--color-secondary);
+}
+
+.management-tourism__intro {
+  margin-bottom: 3.3rem;
+}
+
+.management-tourism__sports {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 850px) {
+  .management-tourism__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .management-tourism__intro {
+    margin-bottom: 2rem;
+  }
+}

@@ -1,0 +1,36 @@
+.journey {
+  background: var(--color-background);
+}
+
+.journey .section-title {
+  font-size: 4.2rem;
+}
+
+.journey__text {
+  margin-top: 1.5rem;
+}
+
+.journey__text p {
+  color: var(--color-muted-foreground);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.journey__text p + p {
+  margin-top: 0.9rem;
+}
+
+.journey__text strong {
+  color: var(--color-foreground);
+  font-weight: 700;
+}
+
+@media (max-width: 600px) {
+  .journey .section-title {
+    font-size: 3.3rem;
+  }
+
+  .journey__text p {
+    font-size: 0.91rem;
+  }
+}

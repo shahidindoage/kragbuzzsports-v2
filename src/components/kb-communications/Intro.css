@@ -1,0 +1,18 @@
+.kb-intro {
+  background: var(--color-background);
+}
+
+.kb-intro .section-title {
+  font-size: 4.2rem;
+}
+
+.kb-intro__text {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  /* "Communications." is one long word, so the size follows the screen width to keep it on one line. */
+  .kb-intro .section-title {
+    font-size: clamp(2.4rem, 12vw, 3.3rem);
+  }
+}

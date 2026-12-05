@@ -1,0 +1,19 @@
+.kragfit-highlights {
+  background: var(--color-secondary);
+}
+
+.kragfit-highlights__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .kragfit-highlights__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .kragfit-highlights__intro {
+    margin-bottom: 2rem;
+  }
+}

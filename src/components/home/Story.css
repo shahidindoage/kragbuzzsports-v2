@@ -1,0 +1,135 @@
+.story {
+  background: var(--color-secondary);
+}
+
+.story__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  align-items: center;
+  gap: 6rem;
+}
+
+.story__image-wrap {
+  position: relative;
+  min-height: 470px;
+  overflow: hidden;
+  background: var(--color-carbon);
+}
+
+.story__image-wrap img {
+  width: 100%;
+  height: 100%;
+  min-height: 470px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.story__image-label {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0.9rem 1.15rem;
+  background: var(--color-carbon);
+  color: var(--color-background);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.story__content .section-title {
+  font-size: 4.2rem;
+}
+
+.story__lead {
+  max-width: 650px;
+  margin: 1.5rem 0 2.15rem;
+  color: var(--color-muted-foreground);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+/* Mission / vision */
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-bottom: 2rem;
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.mission-grid > div {
+  padding: 1.35rem 1.5rem 1.35rem 0;
+}
+
+.mission-grid > div + div {
+  padding-right: 0;
+  padding-left: 1.5rem;
+  border-left: 1px solid var(--color-border);
+}
+
+.mission-grid h3 {
+  margin: 0 0 0.7rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+
+.mission-grid p {
+  color: var(--color-muted-foreground);
+  font-size: 0.82rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 1100px) {
+  .story__grid {
+    gap: 3.5rem;
+  }
+}
+
+@media (max-width: 850px) {
+  .story__grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .story__image-wrap,
+  .story__image-wrap img {
+    min-height: 390px;
+  }
+}
+
+@media (max-width: 600px) {
+  .story__grid {
+    gap: 2.25rem;
+  }
+
+  .story__image-wrap,
+  .story__image-wrap img {
+    min-height: 295px;
+  }
+
+  .story__content .section-title {
+    font-size: 3.3rem;
+  }
+
+  .story__lead {
+    font-size: 0.91rem;
+  }
+
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .mission-grid > div,
+  .mission-grid > div + div {
+    padding: 1.2rem 0;
+  }
+
+  .mission-grid > div + div {
+    border-top: 1px solid var(--color-border);
+    border-left: 0;
+  }
+}

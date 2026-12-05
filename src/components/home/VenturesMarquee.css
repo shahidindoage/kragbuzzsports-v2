@@ -1,0 +1,117 @@
+.group-ventures {
+  overflow: hidden;
+  padding-block: 2.5rem;
+  background: var(--color-carbon);
+  color: var(--color-background);
+  border-top: 4px solid var(--color-primary);
+}
+
+.venture-marquee {
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+}
+
+.venture-marquee__track {
+  display: flex;
+  width: max-content;
+  animation: venture-marquee 48s linear infinite;
+}
+
+/* Pause the scroll while the visitor hovers a logo. */
+.venture-marquee:hover .venture-marquee__track {
+  animation-play-state: paused;
+}
+
+.venture-marquee__group {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+.venture-mark {
+  display: grid;
+  width: 220px;
+  flex: 0 0 auto;
+  place-items: center;
+  transition: opacity 180ms ease;
+}
+
+.venture-mark:hover {
+  opacity: 0.85;
+}
+
+.venture-mark__image {
+  display: grid;
+  width: 100%;
+  min-height: 148px;
+  place-items: center;
+  padding: 0.65rem;
+  background: var(--color-background);
+}
+
+.venture-mark__image img {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 128px;
+  object-fit: contain;
+}
+
+@keyframes venture-marquee {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 850px) {
+  .group-ventures {
+    padding-block: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .group-ventures {
+    padding-block: 1.5rem;
+  }
+
+  .venture-marquee__group {
+    gap: 1rem;
+    padding-right: 1rem;
+  }
+
+  .venture-mark {
+    width: 170px;
+  }
+
+  .venture-mark__image {
+    min-height: 104px;
+    padding: 0.45rem;
+  }
+
+  .venture-mark__image img {
+    max-height: 86px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* Stop the animation and let the single visible group scroll horizontally. */
+  .venture-marquee {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+
+  .venture-marquee__track {
+    animation: none !important;
+  }
+
+  .venture-marquee__group[aria-hidden="true"] {
+    display: none;
+  }
+}

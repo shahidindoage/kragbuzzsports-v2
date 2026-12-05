@@ -1,0 +1,19 @@
+.video-tour {
+  background: var(--color-background);
+}
+
+.video-tour__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .video-tour__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .video-tour__intro {
+    margin-bottom: 2rem;
+  }
+}

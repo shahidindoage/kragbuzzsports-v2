@@ -1,0 +1,8 @@
+.media-intro {
+  background: var(--color-white);
+}
+
+/* A long paragraph, so give it a little more room than the default. */
+.media-intro .section-intro__body {
+  max-width: 560px;
+}

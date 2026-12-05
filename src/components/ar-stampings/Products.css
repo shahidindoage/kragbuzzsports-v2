@@ -1,0 +1,24 @@
+.ar-products {
+  background: var(--color-secondary);
+}
+
+.ar-products__intro {
+  margin-bottom: 3.3rem;
+}
+
+/* The viewer's close button and arrows sit on the corners and edges of the image, so the charts start inside them. */
+.ar-products .lightbox__image {
+  padding: 3.25rem 3.5rem 0.75rem;
+}
+
+@media (max-width: 850px) {
+  .ar-products__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .ar-products__intro {
+    margin-bottom: 2rem;
+  }
+}

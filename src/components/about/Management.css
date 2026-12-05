@@ -1,0 +1,31 @@
+.management {
+  background: var(--color-secondary);
+}
+
+.management__intro {
+  margin-bottom: 3.3rem;
+}
+
+.management__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+}
+
+@media (max-width: 850px) {
+  .management__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .management__intro {
+    margin-bottom: 2rem;
+  }
+
+  .management__grid {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}

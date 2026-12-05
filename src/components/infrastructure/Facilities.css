@@ -1,0 +1,31 @@
+.facilities {
+  background: var(--color-background);
+}
+
+.facilities .section-title {
+  font-size: 4.2rem;
+}
+
+.facilities__text {
+  margin-top: 1.5rem;
+}
+
+.facilities__text p {
+  color: var(--color-muted-foreground);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+.facilities__text p + p {
+  margin-top: 0.9rem;
+}
+
+@media (max-width: 600px) {
+  .facilities .section-title {
+    font-size: 3.3rem;
+  }
+
+  .facilities__text p {
+    font-size: 0.91rem;
+  }
+}

@@ -1,0 +1,54 @@
+.ar-machines {
+  background: var(--color-background);
+}
+
+.ar-machines__intro {
+  margin-bottom: 3.3rem;
+}
+
+/* Numbered in three columns, each machine on a ruled line. */
+.machine-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 2.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  counter-reset: machine;
+}
+
+.machine-list li {
+  display: grid;
+  grid-template-columns: 2.4rem 1fr;
+  align-items: baseline;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--color-border);
+  counter-increment: machine;
+}
+
+.machine-list li::before {
+  content: counter(machine, decimal-leading-zero);
+  color: var(--color-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+@media (max-width: 850px) {
+  .ar-machines__intro {
+    margin-bottom: 2.4rem;
+  }
+
+  .machine-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .ar-machines__intro {
+    margin-bottom: 2rem;
+  }
+
+  .machine-list {
+    grid-template-columns: 1fr;
+  }
+}

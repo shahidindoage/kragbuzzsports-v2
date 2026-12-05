@@ -1,0 +1,21 @@
+.management-intro {
+  background: var(--color-background);
+}
+
+.management-intro__lead {
+  max-width: 620px;
+  color: var(--color-foreground);
+  font-size: 1.2rem;
+  font-weight: 500;
+  line-height: 1.55;
+}
+
+.management-intro__text {
+  margin-top: 1.25rem;
+}
+
+@media (max-width: 600px) {
+  .management-intro__lead {
+    font-size: 1.05rem;
+  }
+}

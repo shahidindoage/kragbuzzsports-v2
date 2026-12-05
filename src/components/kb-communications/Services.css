@@ -1,0 +1,19 @@
+.kb-services {
+  background: var(--color-secondary);
+}
+
+.kb-services__intro {
+  margin-bottom: 3.3rem;
+}
+
+@media (max-width: 850px) {
+  .kb-services__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .kb-services__intro {
+    margin-bottom: 2rem;
+  }
+}

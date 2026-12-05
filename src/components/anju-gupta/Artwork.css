@@ -1,0 +1,60 @@
+.artwork {
+  background: var(--color-secondary);
+}
+
+.artwork__intro {
+  margin-bottom: 3.3rem;
+}
+
+/* The source thumbnails are 150px squares, so eight to a row keeps them close to their own size. */
+.artwork__grid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+  gap: 0.6rem;
+  list-style: none;
+}
+
+.artwork__grid li {
+  min-width: 0;
+}
+
+.artwork__grid img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+/* The "more" tile takes the shape of the works around it. */
+.artwork .more-tile {
+  min-height: 0;
+  aspect-ratio: 1;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  font-size: 0.7rem;
+}
+
+.artwork .more-tile svg {
+  width: 1.5rem;
+  height: 1.5rem;
+}
+
+@media (max-width: 850px) {
+  .artwork__intro {
+    margin-bottom: 2.4rem;
+  }
+
+  .artwork__grid {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .artwork__intro {
+    margin-bottom: 2rem;
+  }
+
+  .artwork__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+}
