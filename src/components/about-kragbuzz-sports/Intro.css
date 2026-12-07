@@ -1,0 +1,56 @@
+.kbs-intro {
+  background: var(--color-background);
+}
+
+.kbs-intro .section-title {
+  font-size: 4.2rem;
+}
+
+/* The meaning of "Krag", set apart from the body copy. */
+.kbs-intro__name {
+  max-width: 600px;
+  margin: 1.5rem 0 0;
+  padding-left: 1.1rem;
+  border-left: 3px solid var(--color-primary);
+  color: var(--color-foreground);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.7;
+}
+
+.kbs-intro__text {
+  margin-top: 1.25rem;
+}
+
+.kbs-intro__columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3rem;
+  margin-top: 4rem;
+  padding-top: 3rem;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (max-width: 850px) {
+  .kbs-intro__columns {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+    padding-top: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .kbs-intro .section-title {
+    font-size: 3.3rem;
+  }
+
+  .kbs-intro__name {
+    font-size: 0.93rem;
+  }
+
+  .kbs-intro__columns {
+    margin-top: 2.4rem;
+    padding-top: 2rem;
+  }
+}

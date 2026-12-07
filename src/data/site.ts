@@ -67,9 +67,9 @@ export const siteNavigation: NavItem[] = [
   {
     label: "KragBuzz Sports",
     children: [
-      { label: "About KragBuzz Sports", href: "https://kragbuzzsports.com/about-kragbuzz-sports/" },
-      { label: "Product Category", href: "https://kragbuzzsports.com/product-category/" },
-      { label: "Products", href: "https://kragbuzzsports.com/products/" },
+      { label: "About KragBuzz Sports", href: "/about-kragbuzz-sports" },
+      { label: "Product Category", href: "/product-category" },
+      { label: "Products", href: "/products" },
       {
         label: "Corporate Merchandise",
         href: "https://kragbuzzsports.com/corporate-merchandise/",
@@ -79,8 +79,8 @@ export const siteNavigation: NavItem[] = [
   {
     label: "KragCaps",
     children: [
-      { label: "Caps & Hats", href: "https://kragbuzzsports.com/kragcaps/" },
-      { label: "Bag", href: "https://kragbuzzsports.com/bag/" },
+      { label: "Caps & Hats", href: "/kragcaps" },
+      { label: "Bag", href: "/bag" },
     ],
   },
   { label: "KragFit", href: "/kragfit" },
@@ -98,26 +98,22 @@ export const siteNavigation: NavItem[] = [
       },
     ],
   },
-  {
-    label: "Foundation For Children",
-    href: "https://kragbuzzsports.com/foundation-for-children/",
-  },
+  { label: "Foundation For Children", href: "/foundation-for-children" },
 ];
 
 export const quickLinks = [
-  { label: "Home", href: "#top" },
-  { label: "Our story", href: "#story" },
-  { label: "Experience", href: "#experience" },
-  { label: "Our brands", href: "#brands" },
+  { label: "Home", href: "/" },
+  { label: "Our Story", href: "/about-kragbuzz" },
+  { label: "What We Do", href: "/what-we-do" },
   { label: "Video", href: "/video" },
   { label: "Media", href: "/media" },
   { label: "News & Events", href: "/news-events" },
-  { label: "Contact us", href: "/contact-us" },
+  { label: "Contact Us", href: "/contact-us" },
 ];
 
 export const brandLinks = [
-  { label: "KragBuzz Sports", href: "https://kragbuzzsports.com/about-kragbuzz-sports/" },
-  { label: "KragCaps", href: "https://kragbuzzsports.com/kragcaps/" },
+  { label: "KragBuzz Sports", href: "/about-kragbuzz-sports" },
+  { label: "KragCaps", href: "/kragcaps" },
   { label: "KragFit", href: "/kragfit" },
   { label: "SportzOclock", href: "https://sportzoclock.com/" },
   { label: "KragBuzz Retail", href: "/kragbuzz-retail" },

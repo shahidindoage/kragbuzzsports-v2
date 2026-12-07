@@ -1,0 +1,212 @@
+.product-ranges {
+  background: var(--color-secondary);
+}
+
+.product-ranges__intro {
+  margin-bottom: 3.6rem;
+}
+
+.product-range {
+  padding-block: 3.4rem;
+}
+
+.product-range + .product-range {
+  border-top: 1px solid var(--color-border);
+}
+
+.product-range__header {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 1.5rem;
+  margin-bottom: 2.2rem;
+}
+
+.product-range__number {
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.product-range__heading {
+  min-width: 0;
+  max-width: 700px;
+}
+
+.product-range__title {
+  margin: 0 0 0.5rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1.05;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+.product-range__text {
+  color: var(--color-muted-foreground);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.product-range__meta {
+  color: var(--color-muted-foreground);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.product-range__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+}
+
+/* Closing block: what we can print, beside how an order runs. */
+.product-ranges__craft {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 3.5rem;
+  margin-top: 4rem;
+  padding-top: 3.4rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.product-ranges__aside-title {
+  margin: 0 0 1rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.product-ranges__aside .editorial-link {
+  margin-top: 1.5rem;
+}
+
+.product-ranges__steps {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 2.5rem;
+  margin: 3.6rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.product-ranges__step {
+  padding-top: 1.5rem;
+  border-top: 2px solid var(--color-primary);
+}
+
+.product-ranges__step-index {
+  display: block;
+  margin-bottom: 0.9rem;
+  color: var(--color-primary);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1;
+}
+
+.product-ranges__step-title {
+  margin: 0 0 0.6rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.product-ranges__step-text {
+  color: var(--color-muted-foreground);
+  font-size: 0.88rem;
+  line-height: 1.7;
+}
+
+@media (max-width: 1100px) {
+  .product-range__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .product-ranges__intro {
+    margin-bottom: 2.6rem;
+  }
+
+  .product-range__header {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    gap: 1rem;
+    margin-bottom: 1.8rem;
+  }
+
+  .product-range__meta {
+    grid-column: 2;
+  }
+
+  .product-range__title {
+    font-size: 1.85rem;
+  }
+
+  .product-range__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .product-ranges__craft {
+    grid-template-columns: 1fr;
+    gap: 2.4rem;
+    margin-top: 3rem;
+    padding-top: 2.6rem;
+  }
+
+  .product-ranges__steps {
+    grid-template-columns: 1fr;
+    gap: 1.6rem;
+    margin-top: 2.6rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .product-range {
+    padding-block: 2.6rem;
+  }
+
+  .product-range__header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  .product-range__meta {
+    grid-column: auto;
+  }
+
+  .product-range__title {
+    font-size: 1.7rem;
+  }
+
+  .product-range__grid {
+    gap: 0.75rem;
+  }
+
+  /* Narrow cards: smaller title and padding so long names stay inside the frame. */
+  .product-range .image-card__body {
+    padding: 1rem 0.9rem 1.1rem;
+  }
+
+  .product-range .image-card__title {
+    margin-bottom: 0.45rem;
+    font-size: 1.05rem;
+  }
+
+  .product-range .image-card__hint {
+    margin-top: 0.75rem;
+    font-size: 0.66rem;
+  }
+}

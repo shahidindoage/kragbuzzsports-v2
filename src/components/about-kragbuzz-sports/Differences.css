@@ -1,0 +1,98 @@
+.kbs-differences {
+  background: var(--color-background);
+}
+
+.kbs-differences__intro {
+  margin-bottom: 3.3rem;
+}
+
+.difference-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  list-style: none;
+}
+
+.difference-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  transition: border-color 180ms ease;
+}
+
+.difference-card:hover {
+  border-color: color-mix(in oklab, var(--color-foreground) 38%, transparent);
+}
+
+.difference-card__media {
+  overflow: hidden;
+  background: var(--color-carbon);
+}
+
+.difference-card__media img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  transition: transform 700ms cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.difference-card:hover .difference-card__media img {
+  transform: scale(1.05);
+}
+
+.difference-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  padding: 1.5rem 1.5rem 1.6rem;
+}
+
+.difference-card__title {
+  margin: 0 0 0.7rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 400;
+  line-height: 1.15;
+  text-transform: uppercase;
+}
+
+.difference-card__text {
+  color: var(--color-muted-foreground);
+  font-size: 0.91rem;
+  line-height: 1.75;
+}
+
+/* Pinned to the bottom so the links line up across a row. */
+.difference-card__link {
+  margin-top: auto;
+  padding-top: 1.15rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1100px) {
+  .difference-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .kbs-differences__intro {
+    margin-bottom: 2.4rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .kbs-differences__intro {
+    margin-bottom: 2rem;
+  }
+
+  .difference-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}

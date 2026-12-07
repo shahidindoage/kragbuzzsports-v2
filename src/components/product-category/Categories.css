@@ -1,0 +1,136 @@
+.product-categories {
+  background: var(--color-secondary);
+  padding-block: 7.5rem;
+}
+
+/* Each range gets a turn on the light band; a rule keeps the long page readable. */
+.product-category {
+  padding-block: 3.6rem;
+}
+
+.product-category + .product-category {
+  border-top: 1px solid var(--color-border);
+}
+
+.product-category__header {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 1.5rem;
+  margin-bottom: 2.4rem;
+}
+
+.product-category__number {
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.product-category__heading {
+  max-width: 720px;
+}
+
+.product-category__title {
+  margin: 0 0 0.5rem;
+  color: var(--color-foreground);
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  font-weight: 400;
+  line-height: 1.02;
+  text-transform: uppercase;
+}
+
+.product-category__text {
+  color: var(--color-muted-foreground);
+  font-size: 0.95rem;
+  line-height: 1.75;
+}
+
+.product-category__meta {
+  color: var(--color-muted-foreground);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.product-category__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  list-style: none;
+}
+
+@media (max-width: 1100px) {
+  .product-category__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 850px) {
+  .product-categories {
+    padding-block: 5.5rem;
+  }
+
+  .product-category__header {
+    grid-template-columns: 2.5rem minmax(0, 1fr);
+    gap: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .product-category__meta {
+    grid-column: 2;
+  }
+
+  .product-category__title {
+    font-size: 2.1rem;
+  }
+
+  .product-category__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .product-categories {
+    padding-block: 4.5rem;
+  }
+
+  .product-category {
+    padding-block: 2.8rem;
+  }
+
+  .product-category__header {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+
+  .product-category__meta {
+    grid-column: auto;
+  }
+
+  .product-category__title {
+    font-size: 1.9rem;
+  }
+
+  .product-category__grid {
+    gap: 0.75rem;
+  }
+
+  /* Narrow cards: smaller title and padding so long product names stay inside the frame. */
+  .product-category .image-card__body {
+    padding: 1rem 0.9rem 1.1rem;
+  }
+
+  .product-category .image-card__title {
+    margin-bottom: 0.45rem;
+    font-size: 1.05rem;
+  }
+
+  .product-category .image-card__hint {
+    margin-top: 0.75rem;
+    font-size: 0.66rem;
+  }
+}

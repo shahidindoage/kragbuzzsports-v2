@@ -1,0 +1,17 @@
+.foundation-intro {
+  background: var(--color-background);
+}
+
+.foundation-intro .section-title {
+  font-size: 4.2rem;
+}
+
+.foundation-intro__text {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .foundation-intro .section-title {
+    font-size: 3.3rem;
+  }
+}

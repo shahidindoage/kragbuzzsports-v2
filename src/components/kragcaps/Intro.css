@@ -1,0 +1,17 @@
+.kragcaps-intro {
+  background: var(--color-background);
+}
+
+.kragcaps-intro .section-title {
+  font-size: 4.2rem;
+}
+
+.kragcaps-intro__text {
+  margin-top: 1.5rem;
+}
+
+@media (max-width: 600px) {
+  .kragcaps-intro .section-title {
+    font-size: 3.3rem;
+  }
+}
