@@ -1,0 +1,47 @@
+.merch-intro {
+  background: var(--color-background);
+}
+
+.merch-intro .section-title {
+  font-size: 4.2rem;
+}
+
+.merch-intro__text {
+  margin-top: 1.5rem;
+}
+
+.merch-intro__benefits {
+  margin-top: 4.5rem;
+  padding-top: 3.4rem;
+  border-top: 1px solid var(--color-border);
+}
+
+.merch-intro__benefits-text {
+  max-width: 460px;
+  margin: 0 0 2.6rem;
+  color: var(--color-muted-foreground);
+  font-size: 0.98rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 850px) {
+  .merch-intro__benefits {
+    margin-top: 3.2rem;
+    padding-top: 2.6rem;
+  }
+
+  .merch-intro__benefits-text {
+    margin-bottom: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .merch-intro .section-title {
+    font-size: 3.3rem;
+  }
+
+  .merch-intro__benefits {
+    margin-top: 2.6rem;
+    padding-top: 2.2rem;
+  }
+}

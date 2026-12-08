@@ -6,6 +6,7 @@ import ArStampingsPage from "./pages/ArStampingsPage";
 import AboutPage from "./pages/AboutPage";
 import BagPage from "./pages/BagPage";
 import ContactPage from "./pages/ContactPage";
+import CorporateMerchandisePage from "./pages/CorporateMerchandisePage";
 import FoundationForChildrenPage from "./pages/FoundationForChildrenPage";
 import HomePage from "./pages/HomePage";
 import InfrastructurePage from "./pages/InfrastructurePage";
@@ -38,6 +39,10 @@ export default function App() {
         <Route path="about-kragbuzz" element={<AboutPage />} />
         <Route path="about-kragbuzz-sports" element={<AboutKragbuzzSportsPage />} />
         <Route path="contact-us" element={<ContactPage />} />
+        <Route
+          path="corporate-merchandise"
+          element={<CorporateMerchandisePage />}
+        />
         <Route path="foundation-for-children" element={<FoundationForChildrenPage />} />
         <Route path="infrastructure" element={<InfrastructurePage />} />
         <Route path="kb-communications" element={<KbCommunicationsPage />} />

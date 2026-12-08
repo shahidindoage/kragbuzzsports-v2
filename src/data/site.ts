@@ -72,7 +72,7 @@ export const siteNavigation: NavItem[] = [
       { label: "Products", href: "/products" },
       {
         label: "Corporate Merchandise",
-        href: "https://kragbuzzsports.com/corporate-merchandise/",
+        href: "/corporate-merchandise",
       },
     ],
   },
